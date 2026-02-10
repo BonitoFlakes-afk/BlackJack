@@ -1,18 +1,30 @@
-## Getting Started
+# Blackjack Game (Java Swing)
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A fully functional Blackjack card game built using Java Swing with an interactive graphical user interface and complete game logic.
 
-## Folder Structure
+## Features
+- Interactive GUI using Java Swing
+- Complete Blackjack gameplay flow
+- Deck shuffling and card dealing
+- Player actions: Hit and Stand
+- Dealer logic and automated turns
+- Accurate hand value calculation
+- Dual-value Ace handling (1 or 11)
+- Bust detection and win/loss conditions
 
-The workspace contains two folders by default, where:
+## Technologies Used
+- Java
+- Java Swing
+- Object-Oriented Programming
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## How to Run
+1. Clone the repository
+2. Open the project in any Java IDE (IntelliJ, Eclipse, NetBeans)
+3. Compile and run the main class
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Gameplay Rules
+- The player can choose to Hit or Stand
+- Hand values are calculated dynamically
+- Aces are counted as 1 or 11 depending on the hand
+- Dealer plays according to standard Blackjack rules
+- The game determines the winner based on final hand values
